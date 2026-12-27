@@ -800,12 +800,12 @@
               {
                 "min_level": 10,
                 "max_level": 10,
-                "species": "SPECIES_PARAS"
+                "species": "SPECIES_TYROGUE"
               },
               {
                 "min_level": 12,
                 "max_level": 12,
-                "species": "SPECIES_PARAS"
+                "species": "SPECIES_TYROGUE"
               },
               {
                 "min_level": 10,
@@ -8416,7 +8416,7 @@
               {
                 "min_level": 7,
                 "max_level": 7,
-                "species": "SPECIES_MANKEY"
+                "species": "SPECIES_ARON"
               },
               {
                 "min_level": 6,
@@ -8490,7 +8490,7 @@
               {
                 "min_level": 8,
                 "max_level": 8,
-                "species": "SPECIES_ARON"
+                "species": "SPECIES_PHANPY"
               },
               {
                 "min_level": 8,
@@ -8500,7 +8500,7 @@
               {
                 "min_level": 12,
                 "max_level": 12,
-                "species": "SPECIES_ARON"
+                "species": "SPECIES_PHANPY"
               },
               {
                 "min_level": 12,
@@ -10807,14 +10807,14 @@
             "encounter_rate": 21,
             "mons": [
               {
-                "min_level": 7,
-                "max_level": 7,
-                "species": "SPECIES_WEEDLE"
+                "min_level": 11,
+                "max_level": 11,
+                "species": "SPECIES_PIDGEY"
               },
               {
-                "min_level": 7,
-                "max_level": 7,
-                "species": "SPECIES_CATERPIE"
+                "min_level": 10,
+                "max_level": 10,
+                "species": "SPECIES_ODDISH"
               },
               {
                 "min_level": 11,
@@ -10824,7 +10824,7 @@
               {
                 "min_level": 12,
                 "max_level": 12,
-                "species": "SPECIES_ODDISH"
+                "species": "SPECIES_YANMA"
               },
               {
                 "min_level": 13,
@@ -10839,17 +10839,17 @@
               {
                 "min_level": 13,
                 "max_level": 13,
-                "species": "SPECIES_PIDGEY"
+                "species": "SPECIES_SURSKIT"
               },
               {
                 "min_level": 14,
                 "max_level": 14,
-                "species": "SPECIES_ODDISH"
+                "species": "SPECIES_MUDKIP"
               },
               {
                 "min_level": 8,
                 "max_level": 8,
-                "species": "SPECIES_KAKUNA"
+                "species": "SPECIES_SWABLU"
               },
               {
                 "min_level": 8,
@@ -10859,12 +10859,12 @@
               {
                 "min_level": 8,
                 "max_level": 8,
-                "species": "SPECIES_METAPOD"
+                "species": "SPECIES_YANMA"
               },
               {
                 "min_level": 12,
                 "max_level": 12,
-                "species": "SPECIES_ABRA"
+                "species": "SPECIES_YANMA"
               }
             ]
           },
