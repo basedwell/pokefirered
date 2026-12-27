@@ -10511,7 +10511,7 @@
               {
                 "min_level": 4,
                 "max_level": 4,
-                "species": "SPECIES_RATTATA"
+                "species": "SPECIES_ARON"
               },
               {
                 "min_level": 4,
@@ -10521,7 +10521,7 @@
               {
                 "min_level": 2,
                 "max_level": 2,
-                "species": "SPECIES_RATTATA"
+                "species": "SPECIES_TEDDIURSA"
               },
               {
                 "min_level": 2,
@@ -10546,7 +10546,7 @@
               {
                 "min_level": 5,
                 "max_level": 5,
-                "species": "SPECIES_MANKEY"
+                "species": "SPECIES_ARON"
               },
               {
                 "min_level": 5,
@@ -10556,7 +10556,7 @@
               {
                 "min_level": 5,
                 "max_level": 5,
-                "species": "SPECIES_MANKEY"
+                "species": "SPECIES_ARON"
               }
             ]
           },
